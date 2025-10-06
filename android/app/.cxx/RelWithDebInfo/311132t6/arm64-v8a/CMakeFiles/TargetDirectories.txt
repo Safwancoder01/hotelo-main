@@ -1,0 +1,2 @@
+C:/Users/safwa/hotelo-main/android/app/.cxx/RelWithDebInfo/311132t6/arm64-v8a/CMakeFiles/edit_cache.dir
+C:/Users/safwa/hotelo-main/android/app/.cxx/RelWithDebInfo/311132t6/arm64-v8a/CMakeFiles/rebuild_cache.dir
